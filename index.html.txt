@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manoj Karyana Store | Ludhiana</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: #ffffff;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1b5e20;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #ffffff;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background-color: #e8f5e9;
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            color: #1b5e20;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .container {
+            padding: 50px 10%;
+            background-color: #ffffff;
+        }
+
+        h3 {
+            text-align: center;
+            color: #2e7d32;
+            font-size: 28px;
+            margin-bottom: 40px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 25px;
+            border-radius: 6px;
+            text-align: center;
+            background-color: #f9f9f9;
+        }
+
+        .product-card h4 {
+            margin-bottom: 10px;
+            color: #1b5e20;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #c62828;
+        }
+
+        .about {
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        .contact {
+            background-color: #2e7d32;
+            color: #ffffff;
+            padding: 50px 10%;
+            text-align: center;
+        }
+
+        .contact p {
+            font-size: 17px;
+            margin: 8px 0;
+        }
+
+        footer {
+            background-color: #1b5e20;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Manoj Karyana Store</h1>
+    <p>Trusted Grocery Store in Ludhiana</p>
+</header>
+
+<nav>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>All Daily Grocery Items Available</h2>
+    <p>Fresh • Affordable • Reliable</p>
+</section>
+
+<div class="container" id="products">
+    <h3>Our Popular Products & Prices</h3>
+
+    <div class="products">
+        <div class="product-card">
+            <h4>Atta (Wheat Flour)</h4>
+            <p>Fresh & high quality</p>
+            <p class="price">₹320 / 10 Kg</p>
+        </div>
+
+        <div class="product-card">
+            <h4>Cooking Oil (Tel)</h4>
+            <p>Pure and healthy oil</p>
+            <p class="price">₹170 / Litre</p>
+        </div>
+
+        <div class="product-card">
+            <h4>Rice (Chawal)</h4>
+            <p>Good quality rice</p>
+            <p class="price">₹40 / Kg</p>
+        </div>
+
+        <div class="product-card">
+            <h4>Other Karyana Items</h4>
+            <p>Dal, sugar, salt, spices, biscuits, soaps & more</p>
+            <p class="price">Best Market Price</p>
+        </div>
+    </div>
+</div>
+
+<div class="container about" id="about">
+    <h3>About Us</h3>
+    <p>
+        Manoj Karyana Store is a well-known local grocery shop serving
+        customers in Dhandhari Kalan, Ludhiana. We provide all daily
+        household and karyana items at reasonable prices with a focus
+        on quality and customer satisfaction.
+    </p>
+</div>
+
+<div class="contact" id="contact">
+    <h3>Contact Information</h3>
+    <p><strong>Owner:</strong> Manoj Kumar</p>
+    <p><strong>Mobile:</strong> 9217914750</p>
+    <p><strong>Address:</strong><br>
+        Singla Colony, Jaspal Banger Road,<br>
+        Dhandhari Kalan, Ludhiana,<br>
+        Punjab
+    </p>
+    <p><strong>Shop Timings:</strong> 7:00 AM – 10:00 PM</p>
+</div>
+
+<footer>
+    © 2025 Manoj Karyana Store | All Rights Reserved
+</footer>
+
+</body>
+</html>
